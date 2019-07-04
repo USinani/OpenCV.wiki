@@ -5,4 +5,3 @@ Welcome to the OpenCV wiki!
 def cvtColor(src, code, dst, dstCn)
 cvtColor(src, code[, dst[, dstCn]]) -> dst . @brief Converts an image from one color space to another. 
 
-image::https://drive.google.com/open?id=1F1h69SDf8aRvA5bPvYVHDQQTcNoGJvlP[circle]
