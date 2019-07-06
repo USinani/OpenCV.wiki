@@ -5,9 +5,10 @@ Welcome to the OpenCV wiki!
 def cvtColor(src, code, dst, dstCn)
 cvtColor(src, code[, dst[, dstCn]]) -> dst . @brief Converts an image from one color space to another. 
 
-# Canny 
-Canny(...)
-+    Canny(image, threshold1, threshold2[, edges[, apertureSize[, L2gradient]]]) -> edges+
+# Canny
+
+ Canny(...)
+    Canny(image, threshold1, threshold2[, edges[, apertureSize[, L2gradient]]]) -> edges
     .   @brief Finds edges in an image using the Canny algorithm @cite Canny86 .
     .
     .   The function finds edges in the input image and marks them in the output map edges using the
@@ -20,23 +21,6 @@ Canny(...)
     .   @param threshold1 first threshold for the hysteresis procedure.
     .   @param threshold2 second threshold for the hysteresis procedure.
     .   @param apertureSize aperture size for the Sobel operator.
-    .   @param L2gradient a flag, indicating whether a more accurate \f$L_2\f$ norm
-    .   \f$=\sqrt{(dI/dx)^2 + (dI/dy)^2}\f$ should be used to calculate the image gradient magnitude (
-    .   L2gradient=true ), or whether the default \f$L_1\f$ norm \f$=|dI/dx|+|dI/dy|\f$ is enough (
-    .   L2gradient=false ).
-
-
-
-   Canny(dx, dy, threshold1, threshold2[, edges[, L2gradient]]) -> edges
-    .   \overload
-    .
-    .   Finds edges in an image using the Canny algorithm with custom image gradient.
-    .
-    .   @param dx 16-bit x derivative of input image (CV_16SC1 or CV_16SC3).
-    .   @param dy 16-bit y derivative of input image (same type as dx).
-    .   @param edges output edge map; single channels 8-bit image, which has the same size as image .
-    .   @param threshold1 first threshold for the hysteresis procedure.
-    .   @param threshold2 second threshold for the hysteresis procedure.
     .   @param L2gradient a flag, indicating whether a more accurate \f$L_2\f$ norm
     .   \f$=\sqrt{(dI/dx)^2 + (dI/dy)^2}\f$ should be used to calculate the image gradient magnitude (
     .   L2gradient=true ), or whether the default \f$L_1\f$ norm \f$=|dI/dx|+|dI/dy|\f$ is enough (
