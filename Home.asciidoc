@@ -5,7 +5,33 @@ Welcome to the OpenCV wiki!
 def cvtColor(src, code, dst, dstCn)
 cvtColor(src, code[, dst[, dstCn]]) -> dst . @brief Converts an image from one color space to another. 
 
-# Canny
+
+# cv2.imread function
+ imread(...)
+    imread(filename[, flags]) -> retval
+    .   @brief Loads an image from a file.
+    .   
+    .   @anchor imread
+    .   
+    .   The function imread loads an image from the specified file and returns it. If the image cannot be
+    .   read (because of missing file, improper permissions, unsupported or invalid format), the function
+    .   returns an empty matrix ( Mat::data==NULL ).
+    .   
+    .   Currently, the following file formats are supported:
+    .   
+    .   -   Windows bitmaps - \*.bmp, \*.dib (always supported)
+    .   -   JPEG files - \*.jpeg, \*.jpg, \*.jpe (see the *Note* section)
+    .   -   JPEG 2000 files - \*.jp2 (see the *Note* section)
+    .   -   Portable Network Graphics - \*.png (see the *Note* section)
+    .   -   WebP - \*.webp (see the *Note* section)
+    .   -   Portable image format - \*.pbm, \*.pgm, \*.ppm \*.pxm, \*.pnm (always supported)
+
+
+# cv2.cvtColor 
+
+
+
+# cv2.Canny
 
  Canny(...)
     Canny(image, threshold1, threshold2[, edges[, apertureSize[, L2gradient]]]) -> edges
@@ -25,3 +51,4 @@ cvtColor(src, code[, dst[, dstCn]]) -> dst . @brief Converts an image from one c
     .   \f$=\sqrt{(dI/dx)^2 + (dI/dy)^2}\f$ should be used to calculate the image gradient magnitude (
     .   L2gradient=true ), or whether the default \f$L_1\f$ norm \f$=|dI/dx|+|dI/dy|\f$ is enough (
     .   L2gradient=false ).
+
