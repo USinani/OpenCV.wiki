@@ -13,7 +13,8 @@ Among many approaches, a general one to detecting an object involves the use of 
 
 What could be the right application for your project?
 
-* depending on the size of the project and results you expect few elements can be considered:
+depending on the size of the project and results you expect few elements can be considered:
+
 * type of raw input image, video and its expected quality (clean pictures/photos/videos or real 'noisy' lots of light and shadows)
 * what is the shape complexity of the object, and error rate you want to achieve
 * computing resources available for your project
