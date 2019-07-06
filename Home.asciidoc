@@ -4,7 +4,7 @@ Welcome to the OpenCV wiki!
 
 What involves object detection?
 
-Among many approaches, a general one to detecting an object is done using the following functions available from OpenCV.
+Among many approaches, a general one to detecting an object involves the use of the following functions available from OpenCV.
 
 * converting colored image to a gray scale
 * thresholding
