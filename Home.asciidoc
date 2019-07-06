@@ -7,7 +7,7 @@ cvtColor(src, code[, dst[, dstCn]]) -> dst . @brief Converts an image from one c
 
 # Canny 
 Canny(...)
-    Canny(image, threshold1, threshold2[, edges[, apertureSize[, L2gradient]]]) -> edges
++    Canny(image, threshold1, threshold2[, edges[, apertureSize[, L2gradient]]]) -> edges+
     .   @brief Finds edges in an image using the Canny algorithm @cite Canny86 .
     .
     .   The function finds edges in the input image and marks them in the output map edges using the
