@@ -2,8 +2,21 @@ Welcome to the OpenCV wiki!
 
 # Object detection 
 
-def cvtColor(src, code, dst, dstCn)
-cvtColor(src, code[, dst[, dstCn]]) -> dst . @brief Converts an image from one color space to another. 
+What involves object detection?
+
+Among many approaches, a general one to detecting an object is done using the following functions available from OpenCV.
+
+* converting colored image to a gray scale
+* thresholding
+* finding contours
+* drawing contours
+
+What could be the right application for your project?
+
+* depending on the size of the project and results you expect few elements can be considered:
+* type of raw input image, video and its expected quality (clean pictures/photos/videos or real 'noisy' lots of light and shadows)
+* what is the shape complexity of the object, and error rate you want to achieve
+* computing resources available for your project
 
 
 # cv2.imread function
