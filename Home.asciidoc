@@ -9,7 +9,9 @@ Among many approaches, a general one to detecting an object involves the use of 
 * converting colored image to gray scale
 * thresholding
 * finding contours
+* approximating contours
 * drawing contours
+* set shape detection rule(s)
 
 What could be the right application for your project?
 
